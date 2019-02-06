@@ -3,12 +3,10 @@
 ## onInit
 onInit事件发生在游戏初始化（Init）事件之后，代表了游戏规则对游戏初始化的相关处理，其内容包括决定初始玩家以及从牌库中抽一定数量的牌到初始手牌当中。该事件对所有玩家可见。
 ## onGamePropertyChange
-onGamePropertyChange事件发生在游戏属性发生改变的时候，比如初始化玩家的行动顺序的时候。通常该事件对所有玩家可见。包含变量：、
-
+onGamePropertyChange事件发生在游戏属性发生改变的时候，比如初始化玩家的行动顺序的时候。通常该事件对所有玩家可见。包含变量：
 * propName：类型为string，代表发生改变的属性的名字。
 * changeType：类型为PropertyChangeType，代表属性改变的类型。
 * value：类型为object，代表改变后的属性的值。
-
 ## onStart
 onStart事件发生在所有玩家替换完初始手牌之后，代表着对战开始。对所有玩家可见。
 ## onTurnStart
