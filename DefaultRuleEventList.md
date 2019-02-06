@@ -8,9 +8,9 @@ onGamePropertyChange事件发生在游戏属性发生改变的时候，比如初
 * changeType：类型为PropertyChangeType，代表属性改变的类型。
 * value：类型为object，代表改变后的属性的值。
 ## onStart
-onStart事件发生在所有玩家替换完初始手牌之后，代表着对战开始。对所有玩家可见。
+onStart事件发生在所有玩家替换完初始手牌之后，代表着对战开始，内容包括回合开始。对所有玩家可见。
 ## onTurnStart
-onTurnStart事件发生在对战开始或另外一个玩家结束回合之后，代表着一个玩家的行动回合开始。对所有玩家可见。
+onTurnStart事件发生在对战开始或另外一个玩家结束回合之后，代表着一个玩家的行动回合开始，内容包括使玩家的水晶总数+1并充满所有水晶和抽一张卡。对所有玩家可见。
 * player_index：类型为int，表示是哪个玩家的回合开始。
 ## onPlayerPropertyChange
 onPlayerPropertyChange事件发生在玩家属性发生改变的时候，比如玩家的水晶数量发生改变。通常对所有玩家可见，具体取决于游戏规则。包含变量：
