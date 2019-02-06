@@ -42,11 +42,11 @@ onUse事件发生在玩家使用卡片的时候。对所有玩家可见。包含
 onAttack事件发生在玩家命令卡片攻击的时候。对所有玩家可见。包含变量：
 * card：类型为Card，代表事件中进行攻击的卡片。
 * target：类型为Card，代表事件中进攻的目标。
-## onSelect
-onSelect事件发生在玩家选择一张卡的时候。对所有玩家可见。包含变量：
+## onChoose
+onChoose事件发生在玩家选择一张卡的时候。对所有玩家可见。包含变量：
 * player_index：类型为int，代表事件中进行选择的玩家索引。
 * index：类型为int，代表事件中玩家选择的卡片索引。
-## onDiscard
-onDiscard事件发生在玩家选择卡片弃掉。对所有玩家可见。包含变量：
+## onSelectHand
+onSelectHand事件发生在玩家选择手牌。对所有玩家可见。包含变量：
 * player_index：类型为int，代表事件中进行弃牌的玩家索引。
 * cards：类型为Card[]，代表事件中被弃掉的卡片。
